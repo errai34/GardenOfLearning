@@ -1,0 +1,12 @@
+{
+  "hash": "4c4053434fd8bf4be34098b88339ece5",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"The Transformer Architecture\"\njupyter: python3\n---\n\n> \"The residual stream is the memory; the attention heads are the read/write heads.\"\n\nI am deconstructing the Transformer not as a black box, but as a system of linear algebra operations.\n\n## 1. The Residual Stream\nThe core intuition: The input embedding moves through the layers, and each attention head just \"adds\" a vector to it. It is an iterative refinement process.\n\n$$x_{l+1} = x_l + \\text{Attention}(x_l) + \\text{MLP}(x_l)$$\n\n## 2. Visualization (Python)\nChecking the dimensions of a standard BERT/GPT model.\n\nimport torch\nimport torch.nn as nn\n\n# A tiny simulation of the Q, K, V mechanism\nd_model = 64\nn_head = 4\n\n# Random input (Batch, Seq_Len, Dim)\nx = torch.randn(1, 10, d_model)\n\nprint(f\"Input shape: {x.shape}\")\n# ... code to visualize attention scores ...\n\n",
+    "supporting": [
+      "transformers_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

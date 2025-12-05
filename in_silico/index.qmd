@@ -1,0 +1,9 @@
+---
+title: "In Silico"
+---
+
+Experiments in computational intelligence.
+
+* [**Transformers**](transformers.qmd)
+    * Dissecting the architecture.
+    * Notes on the Residual Stream and Attention Heads

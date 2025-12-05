@@ -1,0 +1,30 @@
+---
+title: "The Transformer Architecture"
+jupyter: python3
+---
+
+> "The residual stream is the memory; the attention heads are the read/write heads."
+
+I am deconstructing the Transformer not as a black box, but as a system of linear algebra operations.
+
+## 1. The Residual Stream
+The core intuition: The input embedding moves through the layers, and each attention head just "adds" a vector to it. It is an iterative refinement process.
+
+$$x_{l+1} = x_l + \text{Attention}(x_l) + \text{MLP}(x_l)$$
+
+## 2. Visualization (Python)
+Checking the dimensions of a standard BERT/GPT model.
+
+```{python}
+import torch
+import torch.nn as nn
+
+# A tiny simulation of the Q, K, V mechanism
+d_model = 64
+n_head = 4
+
+# Random input (Batch, Seq_Len, Dim)
+x = torch.randn(1, 10, d_model)
+
+print(f"Input shape: {x.shape}")
+# ... code to visualize attention scores ...

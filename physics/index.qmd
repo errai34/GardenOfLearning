@@ -1,0 +1,13 @@
+---
+title: "Physics"
+---
+
+Reconstructing the laws of nature from the extremes.
+
+* [**Astrophysics**](astrophysics.qmd)
+    * *The Stage.* Gravity, Virial Theorems, and the dynamics of the cosmos.
+    * *Current focus:* Understanding the Virial Theorem via simulation.
+
+* [**Thermodynamics**](thermodynamics.qmd)
+    * *The Noise.* Statistical Mechanics, Entropy, and Information Theory.
+    * *Current focus:* The link between Boltzmann distributions and Energy-Based Models.

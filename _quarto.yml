@@ -1,0 +1,14 @@
+website:
+  title: "Garden Of Learning"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: in_silico/index.qmd
+        text: In Silico
+      - href: mathematics/index.qmd
+        text: Mathematics
+      - href: physics/index.qmd
+        text: Physics
+      - href: philosophy/index.qmd
+        text: Philosophy
