@@ -1,0 +1,9 @@
+---
+title: "Mathematics"
+---
+
+The language of patterns, structures, and precise reasoning.
+
+* [**Probability Theory**](probability_theory.qmd)
+    * *The Mathematics of Uncertainty.* Measure theory, random variables, and stochastic processes.
+    * *Current focus:* Foundations and applications.

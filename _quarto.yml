@@ -1,5 +1,10 @@
+project:
+  type: website
+  output-dir: _site
+
 website:
   title: "Garden Of Learning"
+  site-url: "https://errai34.github.io/GardenOfLearning"
   navbar:
     left:
       - href: index.qmd

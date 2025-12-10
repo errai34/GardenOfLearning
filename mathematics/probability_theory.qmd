@@ -1,0 +1,52 @@
+---
+title: "Probability Theory"
+---
+
+> "Probability is the mathematics of uncertainty and information."
+
+Probability theory provides the mathematical framework for reasoning under uncertainty. From coin flips to quantum mechanics to machine learning, it is the language we use to describe randomness and inference.
+
+## 1. Foundations
+
+The core objects:
+- **Sample spaces** $\Omega$: The set of all possible outcomes
+- **Events** $A \subseteq \Omega$: Subsets we can assign probabilities to
+- **Probability measures** $P$: Functions that assign numbers to events
+
+The axioms (Kolmogorov):
+1. $P(A) \geq 0$ for all events $A$
+2. $P(\Omega) = 1$
+3. For disjoint events $A_1, A_2, \ldots$: $P(\bigcup_i A_i) = \sum_i P(A_i)$
+
+## 2. Random Variables
+
+A random variable $X$ is a function $X: \Omega \to \mathbb{R}$ that assigns numbers to outcomes.
+
+Key concepts:
+- **Expectation**: $\mathbb{E}[X] = \int x \, dP(x)$
+- **Variance**: $\text{Var}(X) = \mathbb{E}[(X - \mathbb{E}[X])^2]$
+- **Independence**: $P(X, Y) = P(X)P(Y)$
+
+## 3. Important Distributions
+
+- **Bernoulli**: Binary outcomes (coin flip)
+- **Binomial**: Number of successes in $n$ trials
+- **Poisson**: Rare events in fixed intervals
+- **Normal (Gaussian)**: The bell curve, ubiquitous by the Central Limit Theorem
+- **Exponential**: Waiting times, memoryless processes
+
+## 4. Conditional Probability and Bayes' Theorem
+
+$$P(A|B) = \frac{P(B|A)P(A)}{P(B)}$$
+
+This is the foundation of:
+- Bayesian inference
+- Causal reasoning
+- Machine learning (probabilistic models)
+
+## Current explorations
+
+- Connection between information theory and probability
+- Maximum entropy distributions
+- Stochastic processes and Markov chains
+- Applications in statistical mechanics and ML
